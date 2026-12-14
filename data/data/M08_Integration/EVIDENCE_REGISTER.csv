@@ -1,0 +1,7 @@
+"gene_symbol","evidence","source_url","validation_status","limitations"
+"SST","Reduced SST interneuron proportions in AD","https://pubmed.ncbi.nlm.nih.gov/35754708/","SUPPORTIVE","Cell proportion is not direct gene validation"
+"SLC32A1","Marker of GABAergic inhibitory neurons","https://pmc.ncbi.nlm.nih.gov/articles/PMC9710120/","BIOLOGICAL_CONTEXT","Not independent validation of expression direction"
+"GAD2","Marker of GABAergic inhibitory neurons","https://pmc.ncbi.nlm.nih.gov/articles/PMC9710120/","BIOLOGICAL_CONTEXT","Not independent validation of expression direction"
+"TAC1","Neuropeptide associated with cognition","https://doi.org/10.1038/s41598-024-57104-z","RELATED_EVIDENCE","Cognition association is not causal evidence"
+"PENK","Gene-specific literature review pending",NA,"PENDING","Further literature required"
+"CRH","Gene-specific literature review pending",NA,"PENDING","Further literature required"
