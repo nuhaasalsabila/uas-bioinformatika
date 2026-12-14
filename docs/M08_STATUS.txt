@@ -1,0 +1,11 @@
+Status: PROVISIONAL
+M03 formal approval pending.
+M06 mapping review pending.
+Eligibility: positive RF importance,
+presence in at least 3 of 5 folds,
+and available eigenvector centrality.
+Stability threshold is provisional.
+Weights: 50:50, 25:75, 75:25.
+Exploratory post-evaluation integration.
+Not a clinical biomarker validation.
+Literature review pending.

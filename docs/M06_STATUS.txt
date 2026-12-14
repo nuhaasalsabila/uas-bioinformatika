@@ -1,0 +1,8 @@
+Status: PROVISIONAL
+M03 formal QA approval pending.
+Exploratory analysis only.
+STRING database version: 12.0
+Species: Homo sapiens (9606)
+Mapping policy: first returned match.
+Ambiguous mappings require review.
+Do not use as final approved evidence.
